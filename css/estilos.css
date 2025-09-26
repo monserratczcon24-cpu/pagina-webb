@@ -1,0 +1,26 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.card-header {
+  letter-spacing: 1px;
+}
+
+#resultado {
+  font-size: 1rem;
+  border-left: 5px solid #ffc107; 
+}
+
+button {
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #ffca2c !important;
+  color: black !important;
+}
+
